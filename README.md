@@ -67,9 +67,9 @@ Responsible for:
 
 Users can select a trading pair:
 
-> BTC-USDT
-> ETH-USDT
-> XRP-USDT
+1. BTC-USDT
+2. ETH-USDT
+3. XRP-USDT
 
 Changing the pair triggers:
 
@@ -80,9 +80,9 @@ Changing the pair triggers:
 
 Users can filter the data stream:
 
-> All
-> Candles Only
-> Order Book Only
+1. All
+2. Candles Only
+3. Order Book Only
 
 The WebSocket connection *remains active*, and the UI filters the received data accordingly.
 
@@ -103,13 +103,13 @@ When switching back to a previously viewed pair, cached data is reused instead o
 
 Displays market depth with two sections:
 
-*Asks (Sell Orders)* – colored red
-*Bids (Buy Orders)* – colored green
+1. *Asks (Sell Orders)* – colored red
+2. *Bids (Buy Orders)* – colored green
 
 Each section displays:
-> Price
-> Amount
-> Total
+1. Price
+2. Amount
+3. Total
 
 The order book updates in real-time using WebSocket data.
 
@@ -142,28 +142,27 @@ The dashboard layout adapts to different screen sizes:
 
 ## Assumptions
 
-> The backend provides *complete order book snapshots* rather than incremental updates.
-> Candle updates always correspond to the *latest candle interval*.
+1. The backend provides *complete order book snapshots* rather than incremental updates.
+2. Candle updates always correspond to the *latest candle interval*.
 
 ## Trade-offs
 
 To keep the implementation simple:
 
-> The chart displays *closing prices* instead of full candlestick visualization.
-> Order book depth is limited to the data provided by the mock server.
-> No external state libraries (Redux, Zustand) were used; *React Context* was sufficient.
+1. The chart displays *closing prices* instead of full candlestick visualization.
+2. Order book depth is limited to the data provided by the mock server.
+3. No external state libraries (Redux, Zustand) were used; *React Context* was sufficient.
 
 # Bonus Features Implemented
 
 The following improvements were added beyond the base requirements:
 
-> WebSocket auto-reconnection
-> Connection status indicator
-> Candle data caching
-> Loading indicators
-> Sticky order book header
-> Price movement indicator
-> Responsive layout improvements
+1. WebSocket auto-reconnection
+2. Connection status indicator
+3. Candle data caching
+4. Loading indicators
+5. Sticky order book header
+6. Price movement indicator
 
 # Running the Application
 
